@@ -1,0 +1,8 @@
+body { margin:0; padding:1rem; font-family:Arial,sans-serif; background:#e8f0f7; color:#1c2b3a; }
+main { max-width:480px; margin:2rem auto; background:#fff; padding:1.5rem; border-top:6px solid #1f5f99; border-radius:6px; }
+label { display:block; margin-bottom:.8rem; }
+input, select { display:block; box-sizing:border-box; width:100%; margin-top:.25rem; padding:.5rem; font:inherit; }
+button { background:#1f5f99; color:#fff; border:0; padding:.6rem 1.4rem; border-radius:4px; font:inherit; cursor:pointer; }
+#error { color:#b00020; }
+table { width:100%; border-collapse:collapse; }
+th, td { border:1px solid #b8c7d6; padding:.5rem; text-align:left; }
